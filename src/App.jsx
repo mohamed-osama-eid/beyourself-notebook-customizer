@@ -205,7 +205,7 @@ function App() {
 
   return <main className="page-shell">
     <header className="topbar">
-      <a className="brand" href="#" aria-label="الصفحة الرئيسية لـ BeYourself"><img className="brand-image" src="/beyourself-instagram-logo.webp" alt="شعار BeYourself" /></a>
+      <a className="brand" href="#" aria-label="الصفحة الرئيسية لـ BeYourself"><img className="brand-image" src={`${import.meta.env.BASE_URL}beyourself-instagram-logo.webp`} alt="شعار BeYourself"/></a>
       <span className="top-note">صمّم النوت بوك بتاعك</span>
       <a className="insta-link" href="https://www.instagram.com/beeyourself317/" target="_blank" rel="noreferrer">إنستجرام <ArrowUpRight size={15}/></a>
     </header>
